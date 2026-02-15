@@ -28,8 +28,14 @@
 
   /* Tipografia */
   --font-family: 'Poppins', sans-serif;
+  --text: 400 1rem/1.5 var(--font-family);
+  --text-sm: 400 0.875rem/1.4 var(--font-family);
   --heading1: bold 32px/120% var(--font-family);
   --heading2: bold 24px/120% var(--font-family);
   --heading3: bold 20px/120% var(--font-family);
   --heading4: bold 16px/120% var(--font-family);
+}
+
+body {
+  overflow: hidden;
 }
